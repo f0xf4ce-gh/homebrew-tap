@@ -3,8 +3,8 @@ class Prowl < Formula
 
   desc "Code reviewer that stays quiet until it can prove a bug"
   homepage "https://github.com/f0xf4ce-gh/prowl"
-  url "https://github.com/f0xf4ce-gh/prowl/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "9e8b36ee8038c347c50be31cd2460b73924d6a94058c86523cd57a7ee34aacb0"
+  url "https://github.com/f0xf4ce-gh/prowl/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "096cae15dab7da8141da404eb97cccd18dc90f98f83bbc22254e5baf1c75ccd5"
   license "MIT"
 
   depends_on "gh"
